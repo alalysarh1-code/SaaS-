@@ -1,0 +1,6 @@
+{
+  "name": "ENJAZ FORCE",
+  "description": "An enterprise AI Digital Workforce platform that helps businesses discover, customize, and deploy digital employees alongside CRM, workflow automation, and connected business channels.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
